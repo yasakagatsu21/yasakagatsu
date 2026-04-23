@@ -1,0 +1,60 @@
+import { MenuItem } from "@/types";
+
+export const menuItems: MenuItem[] = [
+  {
+    id: 1,
+    name: "Dada / Paha Atas Hemat",
+    price: 8000,
+    rating: 4.8,
+    image: "/images/crispy_hemat.png",
+    description: "Ayam krispi, kriuk dan juicy",
+  },
+  {
+    id: 2,
+    name: "Sayap / Paha Bawah Crispy",
+    price: 9000,
+    rating: 4.9,
+    image: "/images/upin.png",
+    description: "Pedas menggoda dengan saus sambal ekstra",
+  },
+  {
+    id: 3,
+    name: "Dada / Paha Atas Crispy",
+    price: 13000,
+    rating: 4.7,
+    image: "/images/dada_crispy.png",
+    description: "Lelehan keju mozzarella yang melimpah",
+  },
+  {
+    id: 4,
+    name: "Geprek Hemat",
+    price: 10000,
+    rating: 4.9,
+    image: "/images/geprek_hemat.png",
+    description: "Paket hemat: 2 ayam + nasi + minum",
+  },
+  {
+    id: 5,
+    name: "Geprek Mantap",
+    price: 17000,
+    rating: 4.6,
+    image: "/images/geprek_hemat.png",
+    description: "Sayap ayam dengan 3 varian rasa",
+  },
+  {
+    id: 6,
+    name: "Kentang Goreng",
+    price: 10000,
+    rating: 4.8,
+    image: "/images/kentang_goreng.png",
+    description: "Burger ayam krispi dengan saus spesial",
+  },
+  {
+    id: 7,
+    name: "Indomie Geprek",
+    price: 15000,
+    rating: 4.8,
+    image: "/images/indomie_geprek.png",
+    description: "Burger ayam krispi dengan saus spesial",
+  },
+];
